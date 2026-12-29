@@ -26,7 +26,7 @@
   </tr>
   <tr>
     <td width="70">
-      <img src="https://conferences.uet.edu.pk/iceest/2022/wp-content/uploads/2022/06/9525_1_30509.png" width="46" alt="UET Lahore" />
+      <img src="./assets/uet-lahore.svg" width="46" alt="UET Lahore" />
     </td>
     <td>
       <b>CS Student</b> · UET Lahore<br/>
